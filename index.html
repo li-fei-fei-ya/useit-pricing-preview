@@ -13,19 +13,26 @@
       <textarea id="draft" aria-label="创作描述" placeholder="描述你想做的东西，例如一款透明亚克力挂件……"></textarea>
       <div class="composerfoot"><span>创作示意</span><a class="actionlink" href="#preview">查看完成示例</a></div>
     </div>
-    <button class="priceentry" id="checkBudget" aria-expanded="false" aria-controls="budgetPanel"><span aria-hidden="true">◇</span> 查实物制作价</button>
-    <div class="budgetpanel" id="budgetPanel" hidden>
-      <h2>实物制作参考价</h2>
+    <div class="galleryhint"><span class="hintfull">或者在下面挑一款，照着做你自己的</span><span class="hintshort">挑一款，做你自己的</span><button id="checkBudget" aria-haspopup="dialog" aria-controls="budgetPanel">查实物制作价</button></div>
+    <dialog class="budgetpanel" id="budgetPanel" aria-labelledby="budgetTitle">
+      <div class="panelhead"><h2 id="budgetTitle">实物制作参考价</h2><button id="closeBudget" class="quiet" autofocus>关闭</button></div>
+      <p class="note">按你想定制的规格估价。首页作品卡片显示该作品的售价。</p>
       <div class="choices">
         <label>制品<select id="budgetType"><option value="pendant">亚克力挂件</option><option value="stand">亚克力立牌</option></select></label>
         <label>最长边档位<select id="budgetSize"></select></label>
         <label id="standLabel" hidden>结构<select id="standKind"><option value="1">单插</option><option value="2">双插整套</option><option value="3">三插整套</option></select></label>
       </div>
       <div class="budgetresult"><output id="budgetPrice" aria-live="polite"></output><a id="compareSizes" href="#prices">查看全部尺寸</a></div>
-    </div>
-    <div class="samplehead"><h2>或者挑一款，照着做你自己的</h2></div>
-    <div class="samples"><a href="#detail"><img src="assets/pricing/p3.webp" alt=""><span>亚克力挂件</span></a><a href="#stands"><img src="assets/pricing/p1.webp" alt=""><span>亚克力立牌</span></a></div>
+    </dialog>
   </div>
+  <section class="workgallery" aria-labelledby="galleryTitle">
+    <div class="galleryhead"><h2 id="galleryTitle">圣诞特辑</h2><a href="https://studio.useit.im/#/shop" target="_blank" rel="noopener">去商城查看</a></div>
+    <div class="workgrid">
+      <a class="seasoncover" href="https://studio.useit.im/#/shop" target="_blank" rel="noopener"><strong>你的圣诞礼物<br>从这里开始</strong><span>去商城逛逛</span></a>
+      <article class="workcard"><img src="assets/pricing/work-0.jpg" alt="小狗造型挂件与行李箱"><h3>狗，拉走你的行李</h3><p>US$3.30</p></article>
+      <article class="workcard"><img src="assets/pricing/work-1.jpg" alt="懒猫造型的宠物定制钥匙扣"><h3>搞怪宠物定制钥匙扣</h3><p>US$3.30</p></article>
+    </div>
+  </section>
 </section>
 <section id="preview" hidden>
   <div class="crumb"><a href="#create">创作</a><span>›</span> 项目预览</div>

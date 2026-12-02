@@ -38,6 +38,7 @@ function showCategory(type) {
   get("fullTable").innerHTML = priceTable(type);
 }
 function route() {
+  if (get("budgetPanel").open) get("budgetPanel").close();
   const page = location.hash.slice(1);
   const isCatalog = ["catalog","prices","stands","badge"].includes(page);
   const open = isCatalog && page !== "catalog";
@@ -85,7 +86,9 @@ function updateProof() {
   get("proofSpecText").textContent = "挂件 · 最长边 " + size + " mm";
   get("proofSubtotal").textContent = money(price);
 }
-get("checkBudget").onclick = () => togglePanel(get("checkBudget"), get("budgetPanel"));
+get("checkBudget").onclick = () => get("budgetPanel").showModal();
+get("closeBudget").onclick = () => get("budgetPanel").close();
+get("compareSizes").onclick = () => get("budgetPanel").close();
 get("proofToggle").onclick = () => {
   togglePanel(get("proofToggle"), get("proofDetails"));
   get("proofToggle").textContent = get("proofDetails").hidden ? "查看本款价格明细" : "收起明细";
