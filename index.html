@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>UseIt · 制品价格展示示意</title><link rel="stylesheet" href="assets/pricing/style.css"><script defer src="assets/pricing/app.js"></script></head>
 <body>
-<header class="demo"><div><b>UseIt Studio</b><span class="divider"></span>价格入口示意</div><nav aria-label="切换示意图"><a href="#create">创作首页</a><a href="#preview">设计预览</a><a href="#detail">挂件详情</a><a href="#catalog">制品目录</a></nav></header>
+<header class="demo"><div><b>UseIt Studio</b><span class="divider"></span>价格入口示意</div><nav aria-label="切换示意图"><a href="#create">创作首页</a><a href="#canvas">创作画布</a><a href="#preview">设计预览</a><a href="#detail">挂件详情</a><a href="#catalog">制品目录</a></nav></header>
 <div class="shell"><aside aria-label="工作台导航示意"><strong class="brand"><i>u</i> UseIt <small>测试版</small></strong>
 <a class="sideitem" id="sideCreate" href="#create"><span>✎</span>创作</a><a class="sideitem" id="sideProject" href="#preview"><span>▱</span>项目</a><div class="sideitem"><span>✧</span>灵感</div><div class="sideitem"><span>▤</span>商城</div><a class="sideitem" id="sideProducts" href="#catalog"><span>◇</span>制品</a><div class="recent">最近项目</div></aside>
 <main>
@@ -33,6 +33,32 @@
       <article class="workcard"><img src="assets/pricing/work-1.jpg" alt="懒猫造型的宠物定制钥匙扣"><h3>搞怪宠物定制钥匙扣</h3><p>US$3.30</p></article>
     </div>
   </section>
+</section>
+<section id="canvas" hidden>
+  <div class="crumb"><a href="#create">工作台</a><span>›</span>项目</div>
+  <div class="title"><h1>创作画布</h1><span class="editorMode">编辑中</span></div>
+  <div class="editorShell">
+    <div class="editorStage">
+      <div class="stageTop"><label>画板名称 <input id="artName" aria-label="画板名称" value="我的亚克力设计" maxlength="28"></label></div>
+      <div class="artArea"><div class="artObject" id="artObject">
+        <img id="artPendant" src="assets/pricing/p3.webp" alt="画布上的亚克力挂件">
+        <img id="artStand" src="assets/pricing/p1.webp" alt="画布上的亚克力立牌示意" hidden>
+        <div class="blankArt" id="blankArt" hidden>选择制品后显示示意图</div>
+        <span class="handle tl"></span><span class="handle tr"></span><span class="handle bl"></span><span class="handle br"></span>
+        <span class="artDimension" id="artDimension"></span>
+      </div></div>
+      <div class="stageBottom"><span>画布缩放</span><button id="zoomOut" aria-label="缩小画布">−</button><output id="zoomLabel">100%</output><button id="zoomIn" aria-label="放大画布">＋</button></div>
+    </div>
+    <div class="editorInspector">
+      <h2>制品属性</h2>
+      <label>制品<select id="editType"><option value="">请选择制品</option><option value="pendant" selected>亚克力挂件</option><option value="stand">亚克力立牌</option></select></label>
+      <label>最长边档位<select id="editSize"></select></label>
+      <label id="editStructureLabel" hidden>立牌结构<select id="editStructure"><option value="">请选择结构</option><option value="1">单插</option><option value="2">双插整套</option><option value="3">三插整套</option></select></label>
+      <section class="editorQuote"><h3>当前制作参考价</h3><output id="editorAmount" aria-live="polite"></output>
+        <details id="editorDetails"><summary>计价说明</summary><p id="editorBasis"></p><p>运费和额外工艺费用在下单时确认。</p></details>
+      </section>
+    </div>
+  </div>
 </section>
 <section id="preview" hidden>
   <div class="crumb"><a href="#create">创作</a><span>›</span> 项目预览</div>

@@ -42,14 +42,14 @@ function route() {
   const page = location.hash.slice(1);
   const isCatalog = ["catalog","prices","stands","badge"].includes(page);
   const open = isCatalog && page !== "catalog";
-  const section = isCatalog ? "catalog" : ["preview","detail"].includes(page) ? page : "create";
-  for (const view of ["create","preview","detail","catalog"]) get(view).hidden = view !== section;
+  const section = isCatalog ? "catalog" : ["canvas","preview","detail"].includes(page) ? page : "create";
+  for (const view of ["create","canvas","preview","detail","catalog"]) get(view).hidden = view !== section;
   for (const link of document.querySelectorAll(".demo nav a")) {
     if (link.hash === "#" + section) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   get("sideCreate").classList.toggle("chosen", section === "create");
-  get("sideProject").classList.toggle("chosen", section === "preview");
+  get("sideProject").classList.toggle("chosen", section === "canvas" || section === "preview");
   get("sideProducts").classList.toggle("chosen", isCatalog || section === "detail");
   get("allPrices").hidden = !open;
   get("openPrices").setAttribute("aria-expanded", open);
@@ -127,6 +127,59 @@ cards.forEach(([title, spec, page], i) => {
   link.innerHTML = '<img src="assets/pricing/p' + i + '.webp" alt=""><strong>' + title + '</strong><small>谷子 / 周边 · ' + spec + '</small>';
   get("cards").append(link);
 });
+function setEditorType(initialSize = "") {
+  const type = get("editType").value;
+  const rows = type === "stand" ? stands : pendant;
+  const sizeMenu = get("editSize");
+  sizeMenu.replaceChildren(new Option("请选择尺寸", ""), ...rows.map(([mm]) => new Option(mm + " mm", mm)));
+  sizeMenu.disabled = !type;
+  sizeMenu.value = initialSize;
+  get("editStructureLabel").hidden = type !== "stand";
+  get("editStructure").value = "";
+  get("artPendant").hidden = type !== "pendant";
+  get("artStand").hidden = type !== "stand";
+  get("blankArt").hidden = Boolean(type);
+  updateEditorQuote();
+}
+function updateEditorQuote() {
+  const type = get("editType").value;
+  const size = get("editSize").value;
+  const structure = get("editStructure");
+  const isStand = type === "stand";
+  const sizeText = size ? "最长边 " + size + " mm" : "尺寸未选";
+  get("artDimension").textContent = type ? sizeText : "制品未选";
+  const needed = !type ? "制品" : !size ? "尺寸" : isStand && !structure.value ? "立牌结构" : "";
+  const output = get("editorAmount");
+  const details = get("editorDetails");
+  details.hidden = Boolean(needed);
+  if (needed) {
+    details.open = false;
+    output.textContent = "请选择" + needed + "后显示参考价";
+    output.classList.add("muted");
+    return;
+  }
+  const row = (isStand ? stands : pendant).find(([mm]) => mm === Number(size));
+  const price = row[isStand ? Number(structure.value) : 1];
+  const unit = isStand && structure.value !== "1" ? "套" : "件";
+  output.textContent = price === null ? "此规格价格待确认" : money(price) + " / " + unit;
+  output.classList.toggle("muted", price === null);
+  const product = isStand ? "亚克力立牌 · " + structure.selectedOptions[0].text : "亚克力挂件";
+  get("editorBasis").textContent = product + " · " + sizeText + "。按当前规格的单" + unit + "参考售价查表。";
+}
+get("editType").onchange = () => setEditorType();
+get("editSize").onchange = updateEditorQuote;
+get("editStructure").onchange = updateEditorQuote;
+let canvasZoom = 100;
+function changeZoom(step) {
+  canvasZoom = Math.max(75, Math.min(125, canvasZoom + step));
+  get("artObject").style.transform = "scale(" + canvasZoom / 100 + ")";
+  get("zoomLabel").textContent = canvasZoom + "%";
+  get("zoomOut").disabled = canvasZoom === 75;
+  get("zoomIn").disabled = canvasZoom === 125;
+}
+get("zoomIn").onclick = () => changeZoom(25);
+get("zoomOut").onclick = () => changeZoom(-25);
+setEditorType("60");
 window.addEventListener("hashchange", route);
 showSize(60);
 route();

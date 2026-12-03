@@ -1,8 +1,8 @@
 # UseIt 产品评审页
 
-面向同事或访客公开分享的 UseIt 页面方案统一放在本仓库，使用同一个 GitHub Pages 站点。当前首页提供四种制作价格入口的交互示意。
+面向同事或访客公开分享的 UseIt 页面方案统一放在本仓库，使用同一个 GitHub Pages 站点。当前首页提供五种制作价格入口的交互示意。
 
-[打开评审站](https://li-fei-fei-ya.github.io/useit-pricing-preview/) · [创作首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/#create) · [设计预览](https://li-fei-fei-ya.github.io/useit-pricing-preview/#preview) · [挂件详情](https://li-fei-fei-ya.github.io/useit-pricing-preview/#detail) · [制品目录](https://li-fei-fei-ya.github.io/useit-pricing-preview/#catalog)
+[打开评审站](https://li-fei-fei-ya.github.io/useit-pricing-preview/) · [创作首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/#create) · [创作画布](https://li-fei-fei-ya.github.io/useit-pricing-preview/#canvas) · [设计预览](https://li-fei-fei-ya.github.io/useit-pricing-preview/#preview) · [挂件详情](https://li-fei-fei-ya.github.io/useit-pricing-preview/#detail) · [制品目录](https://li-fei-fei-ya.github.io/useit-pricing-preview/#catalog)
 
 ## 后续页面如何归档
 
