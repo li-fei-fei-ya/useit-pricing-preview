@@ -121,10 +121,12 @@ const cards = [
   ["吧唧","4 种常用尺寸","badge"],["亚克力立牌","51 × 95 × 3 mm","stands"],
   ["多插亚克力立牌","63 × 95 × 3 mm","stands"],["亚克力挂件","60 × 60 × 3 mm · 2 面","detail"]
 ];
+const assetDirectory = new URL(".", document.currentScript.src);
 cards.forEach(([title, spec, page], i) => {
   const link = document.createElement("a");
   link.href = "#" + page;
-  link.innerHTML = '<img src="assets/pricing/p' + i + '.webp" alt=""><strong>' + title + '</strong><small>谷子 / 周边 · ' + spec + '</small>';
+  const thumbnail = new URL("p" + i + ".webp", assetDirectory);
+  link.innerHTML = '<img src="' + thumbnail.href + '" alt=""><strong>' + title + '</strong><small>谷子 / 周边 · ' + spec + '</small>';
   get("cards").append(link);
 });
 function setEditorType(initialSize = "") {
