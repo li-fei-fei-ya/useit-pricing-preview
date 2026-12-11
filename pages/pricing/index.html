@@ -1,5 +1,14 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>UseIt · 制品价格展示示意</title><link rel="stylesheet" href="../../assets/pricing/style.css"><script defer src="../../assets/pricing/app.js"></script></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>UseIt · 制品价格展示示意</title>
+  <script>
+    (() => {
+      const page = "pages/pricing/";
+      const url = new URL(page, "https://li-fei-fei-ya.github.io/useit-prototypes/");
+      url.search = window.location.search;
+      url.hash = window.location.hash;
+      window.location.replace(url.href);
+    })();
+  </script><link rel="stylesheet" href="../../assets/pricing/style.css"><script defer src="../../assets/pricing/app.js"></script></head>
 <body>
 <header class="demo"><div><b>UseIt Studio</b><span class="divider"></span>价格入口示意 <a class="back-to-hub" href="../../">返回原型目录</a></div><nav aria-label="切换示意图"><a href="#create">创作首页</a><a href="#canvas">创作画布</a><a href="#preview">设计预览</a><a href="#detail">挂件详情</a><a href="#catalog">制品目录</a></nav></header>
 <div class="shell"><aside aria-label="工作台导航示意"><strong class="brand"><i>u</i> UseIt <small>测试版</small></strong>

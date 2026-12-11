@@ -1,5 +1,7 @@
 # UseIt 原型库
 
+新原型和评审请到 [useit-prototypes](https://github.com/li-fei-fei-ya/useit-prototypes)。原 Pages 地址继续作为入口，访问时跳转到[新版原型库](https://li-fei-fei-ya.github.io/useit-prototypes/)的对应页面。
+
 面向同事或访客公开分享的 UseIt 交互原型统一放在本仓库，由现有 GitHub Pages 站点发布。
 
 - [原型库首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/)

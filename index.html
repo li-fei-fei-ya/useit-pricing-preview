@@ -6,14 +6,13 @@
   <meta name="robots" content="noindex">
   <title>UseIt 原型库</title>
   <script>
-    const pricingViews = new Set(['#create', '#canvas', '#preview', '#detail', '#catalog', '#prices', '#stands', '#badge']);
-    function openLegacyPricingLink() {
-      if (pricingViews.has(location.hash)) {
-        location.replace(`pages/pricing/${location.search}${location.hash}`);
-      }
-    }
-    openLegacyPricingLink();
-    addEventListener('hashchange', openLegacyPricingLink);
+    (() => {
+      const page = new Set(["#create", "#canvas", "#preview", "#detail", "#catalog"]).has(window.location.hash) ? "pages/pricing/" : "";
+      const url = new URL(page, "https://li-fei-fei-ya.github.io/useit-prototypes/");
+      url.search = window.location.search;
+      url.hash = window.location.hash;
+      window.location.replace(url.href);
+    })();
   </script>
   <link rel="stylesheet" href="assets/library/style.css">
 </head>
