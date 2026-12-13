@@ -4,6 +4,7 @@
 
 - [原型库首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/)
 - [采购工作台](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/procurement-workbench/)。用模拟订单演示批量下载、分批发包、付款后登记和原订单回查。
+- [商家发货与仓库收货](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/order-fulfillment/)。用模拟订单体验商家发货、仓库实收与质检、错货处理、补发和齐套出库。
 - [制品价格展示](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/)。包含[创作首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#create)、[创作画布](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#canvas)、[设计预览](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#preview)、[挂件详情](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#detail)和[制品目录](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#catalog)。原有带 `#` 的价格页面链接会转到对应页面。
 - [成员操作手册](CONTRIBUTING.md)，从准备原型、复制 AI 提示词到发布验收。
 - [PR 模板](.github/pull_request_template.md)，GitHub 创建 PR 时自动带出。
@@ -19,7 +20,8 @@ useit-pricing-preview/
 ├── index.html                      # 现有原型库首页，新增原型时在这里加入口
 ├── pages/                          # 一个原型一个目录
 │   ├── pricing/index.html
-│   └── procurement-workbench/index.html
+│   ├── procurement-workbench/index.html
+│   └── order-fulfillment/index.html
 ├── assets/                         # 原型素材用 assets/<原型标识>/ 归档
 ├── README.md                       # 仓库说明和分享链接
 ├── CONTRIBUTING.md                 # 成员网页操作手册
