@@ -3,6 +3,7 @@
 面向同事或访客公开分享的 UseIt 交互原型统一放在本仓库，由现有 GitHub Pages 站点发布。
 
 - [原型库首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/)
+- [海外结账地址校验](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/checkout-address/)。对照 10 个平台的地址规则，切换美国邮编查看纠错提示、税费和订单金额。
 - [采购工作台](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/procurement-workbench/)。用模拟订单演示批量下载、分批发包、付款后登记和原订单回查。
 - [制品价格展示](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/)。包含[创作首页](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#create)、[创作画布](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#canvas)、[设计预览](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#preview)、[挂件详情](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#detail)和[制品目录](https://li-fei-fei-ya.github.io/useit-pricing-preview/pages/pricing/#catalog)。原有带 `#` 的价格页面链接会转到对应页面。
 - [成员操作手册](CONTRIBUTING.md)，从准备原型、复制 AI 提示词到发布验收。

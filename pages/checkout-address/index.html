@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="description" content="海外结账地址校验调研。切换三组美国邮编，查看地址纠错、预估税和总金额变化，比较 10 个平台的结账规则。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外结账地址校验 · 竞品调研</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f6;color:#192e30;font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}main,nav{max-width:1152px;margin:auto;padding:0 32px}nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding-block:18px;border-bottom:1px solid #cbd8d5;font-size:14px}nav b{margin-right:auto}a{color:#00695e;text-underline-offset:4px}nav a{text-decoration:none}a:hover{text-decoration:underline}header{padding:42px 0 22px}h1,h2,h3,p{margin:0 0 13px}h1{font-size:clamp(30px,4vw,48px);line-height:1.25;letter-spacing:-1px}h2{font-size:26px;margin:42px 0 16px}h3{font-size:18px}header p{max-width:880px;font-size:18px}.meta,small,footer{font-size:14px;color:#506767}.k{font-weight:700;letter-spacing:1.2px;color:#00695e;font-size:14px;margin-right:12px}.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#42605f;border-radius:12px;overflow:hidden}.flow div{padding:20px 23px;color:#fff;background:#163d3d}.flow b{display:block;color:#a7e9d0;font-size:18px;margin-bottom:4px}.panel{border:1px solid #d2ddda;border-radius:12px;background:white;overflow:hidden}.lab{display:grid;grid-template-columns:1fr 1.06fr;gap:22px;padding:24px}.case{background:#f1f5f3;padding:22px;border-radius:10px}.actions{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 9px}button{font:inherit;font-size:14px;background:white;color:#174542;cursor:pointer;border:1px solid #b3c7c2;padding:7px 12px;border-radius:7px}button:hover,button[aria-pressed=true]{background:#00695e;color:white;border-color:#00695e}.fields{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:8px;margin:8px 0 0}.field{font:16px/1.5 "Segoe UI",sans-serif;padding:7px 10px;border:1px solid #a6b8b5;border-radius:6px;background:white}.field small{display:block;font-size:12px}.bad{border:2px solid #b7392f;color:#982920}.warn{color:#a62c20;font-size:14px}.warn button{border:none;background:none;color:#005a54;text-decoration:underline;padding:0 4px;font-weight:700}.price{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid #c7d4d0;margin:17px 0 6px;padding-top:13px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.65}th,td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid #dfe7e4}tr:last-child td{border:0}th{background:#e6eeeb;color:#304c48;font-size:14px}td:first-child{font-weight:bold;width:16%}td:nth-child(2){width:30%}td:last-child{width:25%}td small{display:block;font-size:13px;font-weight:400;margin-top:5px}td a{display:inline-block;margin-right:5px}b{font-weight:650}.note{border-left:3px solid #b58b39;padding:10px 17px;margin:16px 0;background:#faf4e6}.note a{color:#664812}.foot{padding:20px 0 45px}section{scroll-margin:16px}.check td:first-child{width:22%}.check td:last-child{width:23%}.check td:nth-child(2){width:auto}code{font:95% Consolas,monospace;color:#005c53}footer{margin-top:36px;border-top:1px solid #cbd8d5;padding-top:20px}
+@media(max-width:800px){main,nav{padding-inline:16px}nav{gap:12px}nav b{width:100%}.lab,.flow{grid-template-columns:1fr}.lab,.case{padding:14px}.fields{grid-template-columns:1fr 1fr}.fields div:first-child{grid-column:span 2}header{padding-top:26px}h2{font-size:22px}table,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid #cedbd8;padding:12px 0}td:nth-child(n),.check td:nth-child(n){width:100%;padding:5px 15px;border:none}td:first-child{font-size:17px}td small{display:inline;margin-left:6px}td:nth-child(2){color:#4a6060}}
+@media print{body{background:white;font-size:12px}main{padding:0}nav,.actions{display:none}header{padding-top:0}h1{font-size:28px}h2{font-size:19px;margin:18px 0 7px}header p{font-size:14px}td,th{font-size:12px;padding:8px}tr,.lab,.flow,.note{break-inside:avoid}.panel{overflow:visible}.flow div{color:#203535;background:white}.flow b{color:#00695e}.flow{background:white}a{text-decoration:none}h2{break-after:avoid}}
+body{overflow-wrap:anywhere}.lab>*{min-width:0}.case{align-self:start}.priority{padding:18px 22px;margin:16px 0}.priority p:last-child{margin:0}
+@media(max-width:980px){.lab{grid-template-columns:1fr}}
+@media(max-width:800px){nav{font-size:13px;justify-content:space-between;gap:6px}nav a{padding-block:7px}.actions button{flex:1;padding:8px 3px;font-size:13px}.check td:nth-child(3)::before{content:"付款条件　";font-weight:700;color:#00695e}td small{display:block;margin:4px 0 0}td a{margin-block:3px}.field{min-width:0}.case h3{margin-bottom:8px}.note{font-size:15px}}
+</style>
+<nav><b>UseIt　/　结账体验研究</b><a href="#test">实测记录</a><a href="#sites">竞品对照</a><a href="#pay">账单与支付</a><a href="#design">建议与验收</a></nav>
+<main>
+<header>
+<p class="meta">2026.12.14　·　美国站为主　/　实物定制与跨境配送</p>
+<h1>付款前，地址要查到哪一步？</h1>
+<p>建议把确定的错误拦在付款前，把有歧义的修改交给用户确认。遇到配送限制，先看能否换一种运送方式。银行卡核验失败时，只引导用户核对账单资料。</p>
+</header>
+<div class="flow"><div><b>输入地址时</b>联想街道，带出城市、州与邮编。保留手填入口。</div><div><b>显示运费前</b>检查邮编与地区是否匹配，再按商品和地址筛选可用线路。</div><div><b>确认付款时</b>再次核对最终收货地与金额。账单地址允许单独填写。</div></div>
+<section id="test"><h2><span class="k">01</span>Allbirds 美国站实测</h2>
+<div class="panel lab"><div>
+<h3>从一条街道到三个邮编</h3>
+<p><a href="https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey">Women's Tree Runner NZ · Medium Grey</a> → 选择 5 码 → 购物车 → Checkout → Delivery → United States。</p>
+<p>在 Address 输入 <code>1600 Amphitheatre</code>，候选中同时出现 Mountain View 的 Pkwy（94043）和 Del Mar 的 Dr（92014）。选择前者，页面填入街道、城市、州和邮编。公司、公寓号标为选填。</p>
+<p>保持街道、城市与州不变，只改 ZIP code（美国邮编），按 Tab 离开。两种错误都出现加州邮编提示。点击推荐值后，邮编恢复为 94043，错误消失，总额回到 $112.71。</p>
+<div class="actions" aria-label="切换实测状态"><button data-i="0" aria-pressed="false">正确 94043</button><button data-i="1" aria-pressed="false">过短 123</button><button data-i="2" aria-pressed="true">跨州 10001</button></div>
+<small>可切换实测记录。示意图按页面信息重绘，未连接商家系统。</small></div>
+<div class="case" aria-live="polite"><h3>Delivery</h3>
+<div class="field"><small>Address</small>1600 Amphitheatre Pkwy</div>
+<div class="fields"><div class="field"><small>City</small>Mountain View</div><div class="field"><small>State</small>California</div><div id="zip" class="field bad"><small>ZIP code</small><span id="value">10001</span></div></div>
+<div class="warn" id="msg">Enter a valid ZIP code for California.<br>Did you mean <button id="fix">94043</button>?</div>
+<div class="price"><span>Ground Shipping</span><b>Free</b></div>
+<div class="price"><span>预估税 <b id="tax">$0.44</b></span><span>页面总额 <b id="total">$105.42</b></span></div>
+<small>商品 $100.00，页面另列退货保障 $4.98。三次均显示免费陆运。未填写卡号，未提交订单。</small></div></div>
+<p class="note"><b>关键发现</b>　正确邮编时预估税为 $7.73，页面总额 $112.71。改成 123 后分别为 $4.40 和 $109.38，改成 10001 后为 $0.44 和 $105.42。报错时页面仍显示报价。仅记录当次界面，不据此推算税率、最终扣款或付款能否通过。</p>
+</section>
+<section id="sites"><h2><span class="k">02</span>竞品怎么做收货校验</h2>
+<p>以下为官方说明。网站名可打开产品，最右侧链接可查规则与原图。商家后台、买家结账和付后处理分别标注。</p>
+<div class="panel"><table><thead><tr><th>网站与角色</th><th>操作路径</th><th>检查内容与具体数据</th><th>结果与依据</th></tr></thead><tbody>
+<tr><td><a href="https://www.printify.com/">Printify</a><small>定制生产 · 商家手动单</small></td><td>My Products → Create order → Manual → 选商品 → Shipping details → 选配送 → Proceed to payment</td><td>美国地址可整段粘贴。专页要求用拉丁字符，地址第 1 行最多 35 字符，第 2 行 30 字符。示例为 PO Box 1776、Dallas、28034。明确说明不提供地址验证服务。</td><td>邮政信箱不支持快递，官方说明会按标准订单导入。缺字段、邮编与区域不符等可显示 Has issues。<small><a href="https://help.printify.com/hc/en-us/articles/4483607590161-How-can-I-create-a-manual-order-in-Printify">操作图</a><a href="https://help.printify.com/hc/en-us/articles/16899412726161-Are-there-any-specific-requirements-for-shipping-addresses">地址要求</a><a href="https://help.printify.com/hc/en-us/articles/15076632315665-What-does-the-status-of-my-order-mean">异常状态</a></small></td></tr>
+<tr><td><a href="https://www.printful.com/">Printful</a><small>定制生产 · 手动单</small></td><td>New order → 选商品 → 第 3 步填写地址 → Calculate shipping → 选配送 → Continue to review &amp; pay</td><td>选地址簿或粘贴美国地址。有效电话是开启加急配送的条件。地址有误或不完整可能在生产前进入 On hold（暂停处理）。</td><td>到 Orders 查看原因，修正后按通知处理。PayPal 收货信息冲突另有付款失败状态。<small><a href="https://help.printful.com/hc/en-us/articles/50261040104593-How-do-I-place-a-manual-order">操作图</a><a href="https://help.printful.com/hc/en-us/articles/50260921473041-Why-is-my-order-on-hold">暂停原因</a><a href="https://help.printful.com/hc/en-us/articles/50264607936785-How-does-the-Printful-billing-system-work">扣款失败</a></small></td></tr>
+<tr><td><a href="https://www.moo.com/us/">MOO</a><small>印刷 · 美国买家</small></td><td>Checkout → Shipping address → 核对 Billing address → Payment</td><td>美国站结账要求实体街道地址，不能直接填 PO Box（邮政信箱）。付款区空白时，官方建议核对国家、邮编、电话和自动填入的内容是否错位。</td><td>下单后可联系客服改寄信箱，走美国邮政，不支持次日达。未查到固定报错文案。<small><a href="https://support.moo.com/hc/en-us/articles/360060043111-Shipping-to-PO-Boxes-US-only">信箱限制</a><a href="https://support.moo.com/hc/en-us/articles/360035605491-Blank-payment-screen">付款排查</a></small></td></tr>
+<tr><td><a href="https://www.etsy.com/">Etsy</a><small>手作电商 · 买家</small></td><td>商品 → Add to cart → Proceed to checkout → Ship to → Payment → Place your order</td><td>登录用户可切换或新增收货地址。游客核对地址和配送方式后再进入付款。印度收货地址会触发电话填写提示。</td><td>拒付时检查已保存卡片的账单地址与到期时间。未确认是否弹出街道纠错。<small><a href="https://help.etsy.com/hc/en-us/articles/115013196707-How-to-Purchase-an-Item-On-Etsy">购买流程</a><a href="https://help.etsy.com/hc/en-us/articles/115015437707-Why-Was-My-Credit-Card-Declined-During-Checkout?segment=shopping">拒付处理</a></small></td></tr>
+<tr><td><a href="https://www.redbubble.com/">Redbubble</a><small>定制周边 · 买家</small></td><td>Checkout → 支付出错时核对账单地址。已下单则打开确认邮件 → 收货信息下方 Update address?</td><td>核对卡片登记的账单地址。收货地址支持下单后 2 小时内自助更改，不能换国家，因为生产地与收货国家相关。</td><td>超过 2 小时由平台转交印厂，不保证成功。未证实前台逐字段校验。<small><a href="https://help.redbubble.com/hc/en-us/articles/360044838711-I-received-an-error-at-checkout">结账错误</a><a href="https://help.redbubble.com/hc/en-us/articles/201572319-Order-Change-and-Cancelation-Policies">改址动图</a></small></td></tr>
+<tr><td><a href="https://www.shopify.com/">Shopify</a><small>结账系统 · 商家配置</small></td><td>Settings → Checkout → Advanced preferences → Address collection → Validate shipping address</td><td>按官方名单计数，自动补全覆盖 23 个国家或地区，详细收货校验列出 20 个。英国、日本在补全名单，加拿大、美国在两份名单。巴西单列街道、门牌和街区。</td><td>州与邮编等基础校验未过时需更正。Plus 商家有配置例外。高置信度时才给修正建议。<small><a href="https://help.shopify.com/en/manual/checkout-settings/address-collection-preferences">名单及校验规则</a><a href="https://help.shopify.com/en/manual/fulfillment/managing-orders/validating-order-address">下单后检查</a></small></td></tr>
+<tr><td><a href="https://woocommerce.com/">WooCommerce</a><small>可选地址插件</small></td><td>商家在 Settings → Address Validation 配置服务。买家在 Checkout 填邮编 → Lookup Address → 选地址</td><td>英国、荷兰可配置邮编反查。启用强制查询后，先隐藏详细地址框，用户点查询再展开。</td><td>查询失败也会展开字段，给手填留出口。该行为取决于插件和商家配置。<small><a href="https://woocommerce.com/document/address-validation/">插件说明与演示</a></small></td></tr>
+</tbody></table></div>
+<p class="note"><b>注意字段上限</b>　Printify 订单异常页另写电话最多 15 字符、其他字段 30 字符，与地址专页第 1 行 35 字符存在差异。上线前应以实际使用的物流线路和下单接口为准，避免直接截断地址。</p>
+</section>
+<section id="pay"><h2><span class="k">03</span>付款时，谁在核对哪份地址？</h2>
+<div class="panel"><table><thead><tr><th>环节</th><th>操作路径</th><th>具体规则</th><th>对页面的启发</th></tr></thead><tbody>
+<tr><td>银行卡表单<small>Allbirds 实测</small></td><td>Delivery → Payment → 卡片信息下方</td><td>默认勾选“用收货地址作为账单地址”。Shopify 默认允许另填账单地址，商家可配置要求两者一致。</td><td>建议保留单独填写入口，覆盖送礼、代收、公司采购。<small><a href="https://help.shopify.com/en/manual/checkout-settings/address-collection-preferences">默认设置</a></small></td></tr>
+<tr><td><a href="https://www.paypal.com/us/cshelp/article/how-do-i-change-my-shipping-address-for-a-transaction-help1237">PayPal 美国</a><small>钱包收货地址</small></td><td>付款确认页 → 点击收货地址 → 选已有地址或 Add a new address → 核对后付款</td><td>交易完成后，PayPal 无法直接更改该笔交易的收货地址。若必须在交易记录中更正地址，官方建议退款后重新支付。</td><td>钱包返回的地址有变化时，先重算配送、税费和总额，再让用户确认。</td></tr>
+<tr><td><a href="https://docs.stripe.com/disputes/prevention/verification">Stripe</a><small>发卡行核验</small></td><td>商家收集账单街道与邮编 → 用户提交卡支付 → 支持该服务的发卡行核对</td><td>AVS 即银行卡地址验证服务。美国、加拿大、英国发行的多数卡支持街道核对。核验不匹配可能发生在搬家后，商家可配置相关拦截规则。</td><td>区分“不匹配”和“暂时无法核验”。支付失败时保留收货信息，按通道实际错误引导处理。</td></tr>
+<tr><td><a href="https://developer.paypal.com/platforms/checkout/advanced/customize/card-decline-errors/">PayPal 卡支付</a><small>接口结果示例</small></td><td>商家查看卡支付返回的 processor_response → AVS code</td><td><code>Y</code> 街道与五位邮编均匹配，<code>A</code> 仅街道匹配，<code>Z</code> 仅五位邮编匹配，<code>S</code> 服务不支持，<code>U</code> 暂不可用。</td><td>这些代码供技术排查。给买家展示能采取的操作，避免原样显示代码。代码含义以具体支付接口为准。</td></tr>
+</tbody></table></div></section>
+<section id="design"><h2><span class="k">04</span>UseIt 可直接验收的页面规则</h2>
+<p>以下为产品建议和测试样例。收货地址依次检查必填与长度、格式、地区匹配、街道与门牌、物流可达性。银行卡账单地址单独核对。</p>
+<div class="panel priority">
+<p><b>首版必做（P0）</b>　按国家调整字段，校验必填信息、长度、格式和地区匹配。付款前确认物流可达，改址后重算金额，支持另填账单地址。</p>
+<p><b>体验优化（P1）</b>　增加街道联想、一键纠错和地址库检查。有歧义时，展示原地址与建议地址的差异让用户确认。</p>
+<p><b>后续评估（P2）</b>　结合工厂开始生产的时间，确定付款后允许修改地址的期限。</p>
+</div>
+<div class="panel"><table class="check"><thead><tr><th>测试输入或操作</th><th>页面反馈与恢复方式</th><th>付款条件</th></tr></thead><tbody>
+<tr><td>美国 · 输入 1600 Amphitheatre</td><td>显示带城市、州、邮编的候选。选中后补全其余字段，保留用户已填的房间号。支持手动输入。</td><td>无需强制选择候选。</td></tr>
+<tr><td>California + 123</td><td>离开邮编框后在下方提示“请填写有效的美国邮编，例如 94043”。接受符合线路要求的扩展邮编，保留前导 0。</td><td>格式错误，修改后继续。</td></tr>
+<tr><td>California + 10001</td><td>“邮编 10001 与加利福尼亚州不符，请检查州或邮编。”有可靠建议时提供“使用 94043”，不能替用户决定改哪个字段。</td><td>确定冲突时暂停付款，修正后重算。</td></tr>
+<tr><td>英国 · Buckingham Palace Road，SW1W 9TQ</td><td>若地址库只识别到街道，提示“请补充门牌号或建筑名称”。为没有门牌号的楼宇保留建筑名入口。<a href="https://developers.google.com/maps/documentation/address-validation/fix-address-example">Google 缺门牌示例</a></td><td>补全可定位信息后再查配送。</td></tr>
+<tr><td>美国 · Seattle，WA 98033</td><td>Google 案例中 Building D, 451 7th Avenue South 的邮编被建议改为 98104，原意可能是 Kirkland。并列展示原地址和建议地址，高亮差异，提供编辑入口。<a href="https://developers.google.com/maps/documentation/address-validation/confirm-address-example">原始返回数据</a></td><td>先确认城市和邮编。通过基础及配送检查后方可支付。</td></tr>
+<tr><td>PO Box 1776 + 加急</td><td>若只有标准配送可用，禁用加急并标注“此线路无法投递邮政信箱”。展示标准配送价格、时效或更换地址入口。</td><td>换成可用线路后继续。没有可用线路则拦截。</td></tr>
+<tr><td>地址库超时，手填完整</td><td>“暂时无法核实街道，请核对后继续。”允许手填和重试。地址库无结果与物流系统无报价分开处理。</td><td>基本字段合规、有配送报价、用户确认后可继续。待复核订单在投产前处理。</td></tr>
+<tr><td>PayPal 返回新地址</td><td>用最终地址重查所有商品的配送能力。旧报价失效，标出运费、税费及总额变化。防止较早的报价覆盖最新结果。</td><td>确认新总额后才发起扣款。</td></tr>
+<tr><td>收礼人地址 ≠ 持卡人地址</td><td>取消“账单地址同收货地址”后单独填写。仅在支付方明确报告账单不匹配时提示“请核对发卡行登记的街道和邮编，或换一种付款方式”。</td><td>支付结果以通道返回为准。保留收货地址和购物车。</td></tr>
+</tbody></table></div>
+<p class="note"><b>上线后跟踪</b>　分别统计邮编报错后成功修正的会话占比、无可用线路的结账占比、因地址暂停生产的订单占比。按国家和配送方式分析，仅记录错误类型及处理结果，不在分析日志写完整地址。</p>
+</section>
+<footer class="foot">证据范围　·　1 个真实游客结账页，另查 5 家电商或定制网站、2 套结账系统、2 家支付服务和 Google 地址案例。未登录商家后台、未输入银行卡、未下单或扣款。页面金额为单次观察，未获得竞品转化率或误判率。外部链接需要联网，切换实测记录可离线使用。</footer>
+</main>
+<script>
+const data=[['94043','7.73','112.71'],['123','4.40','109.38'],['10001','0.44','105.42']];
+const byId=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('[data-i]')];
+function selectCase(i){
+ const [zip,tax,total]=data[i];
+ byId('value').textContent=zip;
+ byId('tax').textContent='$'+tax;
+ byId('total').textContent='$'+total;
+ byId('msg').hidden=i===0;
+ byId('zip').classList.toggle('bad',i!==0);
+ buttons.forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
+}
+buttons.forEach((button,i)=>button.addEventListener('click',()=>selectCase(i)));
+byId('fix').addEventListener('click',()=>{selectCase(0);buttons[0].focus()});
+</script>
+</html>
